@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainSparks — Support</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0F1923;
+      color: #E8E4DF;
+      line-height: 1.7;
+      padding: 0;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(136,160,190,0.15);
+    }
+    .header .emoji { font-size: 48px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 4px;
+      background: linear-gradient(135deg, #6AADCF, #A08AD8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .header .subtitle {
+      font-size: 14px;
+      color: #8A9AAC;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #6AADCF;
+      margin-top: 36px;
+      margin-bottom: 12px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #8A9AAC;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: rgba(106,173,207,0.08);
+      border-left: 3px solid #6AADCF;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+    .highlight p { margin-bottom: 0; }
+    a { color: #6AADCF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(136,160,190,0.15);
+      font-size: 13px;
+      color: #5A6A7A;
+    }
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .lang-switch a {
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(136,160,190,0.2);
+      font-size: 13px;
+      color: #8A9AAC;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+    .lang-switch a:hover, .lang-switch a.active {
+      background: rgba(106,173,207,0.1);
+      border-color: rgba(106,173,207,0.3);
+      color: #6AADCF;
+      text-decoration: none;
+    }
+    .zh { display: none; }
+    body.show-zh .en { display: none; }
+    body.show-zh .zh { display: block; }
+    .faq-item {
+      background: rgba(106,173,207,0.05);
+      border: 1px solid rgba(136,160,190,0.1);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .faq-item h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #E8E4DF;
+      margin-bottom: 8px;
+    }
+    .faq-item p {
+      margin-bottom: 0;
+    }
+    .contact-card {
+      background: rgba(160,138,216,0.08);
+      border: 1px solid rgba(160,138,216,0.2);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .contact-card .email {
+      font-size: 18px;
+      font-weight: 700;
+      color: #A08AD8;
+      margin-top: 8px;
+    }
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .nav-links a {
+      font-size: 13px;
+      color: #6AADCF;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="#" onclick="document.body.classList.remove('show-zh');document.getElementById('btn-en').classList.add('active');document.getElementById('btn-zh').classList.remove('active');return false;" class="active" id="btn-en">English</a>
+      <a href="#" onclick="document.body.classList.add('show-zh');document.getElementById('btn-zh').classList.add('active');document.getElementById('btn-en').classList.remove('active');return false;" id="btn-zh">繁體中文</a>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="en">
+      <div class="header">
+        <div class="emoji">✨</div>
+        <h1>BrainSparks</h1>
+        <p class="subtitle">Support & Help</p>
+      </div>
+
+      <p>Welcome! BrainSparks is a fun brain-training app for kids ages 5-12. Below you'll find answers to common questions and ways to reach us.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>What games are included?</h3>
+        <p>BrainSparks includes four games: Number Search (find numbers in order), Alphabet Search (find letters in order), Word Shape (spell words by their shape), and Spell Memory (memorize and spell words). Each game adapts to your child's skill level.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What ages is this for?</h3>
+        <p>BrainSparks is designed for children ages 5-12. The adaptive difficulty system adjusts challenges based on your child's grade level and performance.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does the app require an internet connection?</h3>
+        <p>No! BrainSparks works completely offline. No internet, no accounts, no logins required.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is my child's data safe?</h3>
+        <p>Absolutely. BrainSparks collects zero personal data. All game progress and settings are stored only on your device. We have no servers, no analytics, and no ads.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What languages are supported?</h3>
+        <p>The app interface supports English, Traditional Chinese (繁體中文), Simplified Chinese (简体中文), and Japanese (日本語). Word games use English vocabulary.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How does the adaptive difficulty work?</h3>
+        <p>The app tracks your child's performance. After several fast completions, it suggests increasing the difficulty. After several struggles, it suggests an easier level. You can always change the level manually too.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I reset my progress?</h3>
+        <p>You can uninstall and reinstall the app to reset all progress and settings. Since everything is stored locally, this gives you a fresh start.</p>
+      </div>
+
+      <h2>Contact Us</h2>
+      <p>Have a question, suggestion, or found a bug? We'd love to hear from you!</p>
+
+      <div class="contact-card">
+        <p>Email us at:</p>
+        <p class="email"><a href="mailto:brainsparks.app@gmail.com">brainsparks.app@gmail.com</a></p>
+        <p style="margin-top: 12px; font-size: 13px;">We typically respond within 48 hours.</p>
+      </div>
+    </div>
+
+    <!-- CHINESE -->
+    <div class="zh">
+      <div class="header">
+        <div class="emoji">✨</div>
+        <h1>BrainSparks</h1>
+        <p class="subtitle">支援與幫助</p>
+      </div>
+
+      <p>歡迎！BrainSparks 是專為 5-12 歲兒童設計的趣味腦力訓練應用程式。以下是常見問題的解答和聯繫方式。</p>
+
+      <h2>常見問題</h2>
+
+      <div class="faq-item">
+        <h3>包含哪些遊戲？</h3>
+        <p>BrainSparks 包含四個遊戲：數字搜尋（按順序找數字）、字母搜尋（按順序找字母）、單字形狀（根據形狀拼字）和拼字記憶（記住並拼寫單字）。每個遊戲都會根據孩子的程度自動調整難度。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>適合什麼年齡？</h3>
+        <p>BrainSparks 專為 5-12 歲兒童設計。自適應難度系統會根據孩子的年級和表現調整挑戰難度。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>需要網路連線嗎？</h3>
+        <p>不需要！BrainSparks 完全離線運作。不需要網路、不需要帳號、不需要登入。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>孩子的資料安全嗎？</h3>
+        <p>絕對安全。BrainSparks 不收集任何個人資料。所有遊戲進度和設定僅儲存在您的裝置上。我們沒有伺服器、沒有分析工具、也沒有廣告。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>支援哪些語言？</h3>
+        <p>應用程式介面支援英文、繁體中文、簡體中文和日文。單字遊戲使用英文詞彙。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>自適應難度如何運作？</h3>
+        <p>應用程式會追蹤孩子的表現。連續多次快速完成後，會建議提高難度。連續多次遇到困難後，會建議降低難度。您也可以隨時手動更改等級。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>如何重置進度？</h3>
+        <p>您可以卸載並重新安裝應用程式來重置所有進度和設定。由於所有資料都儲存在本機，這會讓您重新開始。</p>
+      </div>
+
+      <h2>聯絡我們</h2>
+      <p>有問題、建議或發現錯誤？我們很樂意聽取您的意見！</p>
+
+      <div class="contact-card">
+        <p>請寄信至：</p>
+        <p class="email"><a href="mailto:brainsparks.app@gmail.com">brainsparks.app@gmail.com</a></p>
+        <p style="margin-top: 12px; font-size: 13px;">我們通常會在 48 小時內回覆。</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2026 BrainSparks. All rights reserved.</p>
+      <div class="nav-links">
+        <a href="./index.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
